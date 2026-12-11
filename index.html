@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amrita for Vingo</title>
-<meta name="claude:search" content="A one-page pitch from a growth intern candidate to Vingo, an Indian C2C buy, sell and bid marketplace. It opens with the candidate styled as an auction lot card, compares Vingo with Circle, OLX and Whatnot, names three gaps and lays out four growth plays and a first-week plan. Looks like a bold auction listing in cobalt, white and paddle yellow.">
+<meta name="claude:search" content="A one-page pitch from a growth intern candidate to Vingo, an Indian buy, sell and bid marketplace. It shows where Vingo deals stall, at the two moments a seller or buyer has to open the app, explains why, and proposes closing deals inside WhatsApp with a test plan and a first-week plan. Styled like an auction listing in cobalt, white and paddle yellow, with a mock WhatsApp chat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday pitch with a playful auction voice, facts kept sober
-   IDEA a Vingo auction listing: the candidate is the lot, the plan is the bid
-   PICTURE a large lot card on a cobalt field, paddle-yellow "bid" accents
-   COLOUR cobalt #1f3cff field, white/ink #0e0f14, paddle yellow #ffd21f accent
+/* VOICE everyday pitch, playful auction framing, sober about the problem
+   IDEA a Vingo auction listing: the candidate is the lot, the deal flow is the case
+   PICTURE lot card in the hero; a deal-flow strip with two stall points; a mock WhatsApp chat
+   COLOUR cobalt #1f3cff field, white/ink #0e0f14, paddle yellow #ffd21f marks the stalls
    TYPE Archivo 800 display + Inter text
-   LAYOUT laptop: title and ask left, lot card right; phone: title, card, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f14);--ink:light-dark(#0e0f14,#eef0f6);--mute:light-dark(#4b4f5c,#a9adbb);--line:light-dark(#e2e4ea,#262a36);--soft:light-dark(#f2f4ff,#161a2a);--cob:#1f3cff;--cobd:light-dark(#1f3cff,#2a3fd6);--pad:#ffd21f;--card:light-dark(#ffffff,#141724)}
+   LAYOUT laptop: title left, lot card right; phone: stacked title, card, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f14);--ink:light-dark(#0e0f14,#eef0f6);--mute:light-dark(#4b4f5c,#a9adbb);--line:light-dark(#e2e4ea,#262a36);--soft:light-dark(#f2f4ff,#161a2a);--cob:#1f3cff;--cobd:light-dark(#1f3cff,#2a3fd6);--pad:#ffd21f;--card:light-dark(#ffffff,#141724);--hi:light-dark(#1f3cff,#ffd21f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -26,8 +26,8 @@ h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
 h3{font-size:20px;font-weight:700}
 p{margin:0}
 a{color:inherit}
-.lead{font-size:17px;color:var(--mute);max-width:62ch;margin-top:12px}
-.src{font-size:13px;color:var(--mute);margin-top:14px}
+.lead{font-size:17px;color:var(--mute);max-width:66ch;margin-top:12px}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -36,10 +36,10 @@ a{color:inherit}
 <style>
 .hero{background:var(--cobd);color:#fff}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,64px);font-weight:800}
+.hero h1{font-size:clamp(36px,5vw,60px);font-weight:800}
 .hero .lead{color:#dfe4ff}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
 .btn.y{background:var(--pad);border-color:var(--pad);color:#0e0f14}
 .btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--pad);outline-offset:3px}
 .mail{margin-top:14px;font-size:14px;color:#dfe4ff}
@@ -56,15 +56,15 @@ a{color:inherit}
 .spec span{font-size:13px;color:var(--mute)}
 .bid{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-top:1px dashed var(--line);padding-top:14px;flex-wrap:wrap}
 .bid small{display:block;font-size:13px;color:var(--mute)}
-.bid strong{font-family:Archivo,sans-serif;font-size:22px}
+.bid strong{font-family:Archivo,sans-serif;font-size:20px}
 .paddle{background:var(--pad);color:#0e0f14;font-weight:700;border-radius:12px;padding:10px 14px;font-size:14px;white-space:nowrap}
 @media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="band hero">
   <div class="wrap hgrid">
     <div>
-      <h1>I want to help Vingo win the auction for Bengaluru's second-hand market.</h1>
-      <p class="lead">I'm Amrita. Final-year CSE at VIT Vellore, currently a Product Growth Intern at MPL. I made this page to go with my resume. It's my take on where Vingo stands right now, the gaps I noticed, and what I'd actually start on.</p>
+      <h1>Vingo's deals stall when someone has to open the app. I want to close them on WhatsApp.</h1>
+      <p class="lead">I'm Amrita, final-year CSE at VIT Vellore and a Product Growth Intern at MPL, applying for Vingo's Growth Intern role. After talking to people on the Vingo team, this page focuses on one problem: sellers who don't open the app to accept bids, and buyers who don't open it to pay. Here's why I think it happens and how I'd fix it.</p>
       <div class="btns">
         <a class="btn y" href="mailto:sharma.amrita15416736@gmail.com?subject=Hiring%20%40Vingo%20%7C%20Growth%20Intern">Email me</a>
         <a class="btn" href="https://www.linkedin.com/in/amrita-kumari-9026712b7/">LinkedIn</a>
@@ -82,93 +82,167 @@ a{color:inherit}
         <div class="spec"><b>200+</b><span>customer calls and demos I ran at Hintro AI</span></div>
         <div class="spec"><b>Auto</b><span>outreach that follows up on its own (n8n, Assessli)</span></div>
       </div>
-      <div class="bid"><div><small>Bonus item</small><strong>I'll chase every bid that doesn't close</strong></div><span class="paddle">Freebie Friday ready</span></div>
+      <div class="bid"><div><small>Bonus item</small><strong>I'll chase every deal that stalls</strong></div><span class="paddle">Freebie Friday ready</span></div>
     </article>
   </div>
 </header>
 
 <style>
-.tbl{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:16px}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--mute);font-weight:600;background:var(--soft)}
-tr:last-child td{border-bottom:0}
-td:first-child{font-weight:700;font-family:Archivo,sans-serif;white-space:nowrap}
-tr.us td{background:color-mix(in srgb,var(--pad) 18%,transparent)}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;white-space:normal}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px;font-weight:500;font-family:Inter,sans-serif}}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:28px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;position:relative}
+.step b{font-family:Archivo,sans-serif;font-size:13px;color:var(--mute)}
+.step h3{font-size:18px}
+.step p{font-size:14px;color:var(--mute)}
+.step.stall{background:var(--pad);border-color:var(--pad);color:#0e0f14}
+.step.stall b,.step.stall p{color:#1d1d1d}
+.tag{align-self:flex-start;background:#0e0f14;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;margin-top:auto}
+.cost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.cost div{border-top:2px solid var(--ink);padding-top:12px}
+.cost h3{font-size:17px;margin-bottom:6px}
+.cost p{font-size:15px;color:var(--mute)}
+@media(max-width:980px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.strip{grid-template-columns:minmax(0,1fr)}.cost{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band">
   <div class="wrap">
-    <h2>Circle is selling the same "safe and easy" story with 2.5× the money. Bidding is what Vingo has that they don't.</h2>
-    <p class="lead">Both are Bengaluru C2C apps with verification, secure payments and doorstep pickup. Circle started a year earlier and raised more. Vingo's thing is the auction: bidding, ₹1 starts, Freebie Friday.</p>
-    <div class="tbl">
-      <table class="stack">
-        <thead><tr><th>Platform</th><th>What it is</th><th>Scale and money</th><th>What it means for Vingo</th></tr></thead>
-        <tbody>
-          <tr class="us"><td>Vingo</td><td>Buy, sell and bid. Verified users, secure payments, doorstep pickup. Freebie Friday bids start at ₹1.</td><td>₹10 Cr seed (Aug 2026). Bengaluru only. Around 15 people.</td><td>Small team, and the only one on this list doing bidding in India.</td></tr>
-          <tr><td>Circle</td><td>Managed C2C with AI-verified listings, pricing help and doorstep logistics.</td><td>₹25 Cr seed (Oct 2026). About ₹25 Cr in sales, 1M visitors and 1 lakh listings in Bengaluru in its first year. Now expanding to other cities.</td><td>Same city, same pitch, bigger budget. Being "safe" won't be enough for Vingo to stand out.</td></tr>
-          <tr><td>OLX India</td><td>Open classifieds. Buyers and sellers sort it out themselves.</td><td>3M+ daily active users. Around 1.7/5 on Trustpilot, and most reviews are about scam calls.</td><td>Tons of sellers who are tired of scammers and want somewhere safer.</td></tr>
-          <tr><td>Whatnot (US)</td><td>Live-stream auctions, lots of them starting at $1.</td><td>$8B+ live GMV in 2025, passed that in the first half of 2026. $20B valuation.</td><td>Hosted live bidding turns shopping into something people tune in for every week.</td></tr>
-        </tbody>
-      </table>
+    <h2>Every deal needs two people to open the app. Both times, it often doesn't happen.</h2>
+    <p class="lead">A Vingo sale only moves forward when the seller opens the app to accept a bid, and again when the buyer opens it to pay. WhatsApp reminders already go out, but at both points the ops team often ends up calling people to log in.</p>
+    <div class="strip">
+      <div class="step"><b>Step 1</b><h3>Listing goes live</h3><p>Often brought over from Facebook Marketplace by Vingo's scraper.</p></div>
+      <div class="step"><b>Step 2</b><h3>A buyer bids</h3><p>One open bid per listing, within the range the app allows.</p></div>
+      <div class="step stall"><b>Step 3</b><h3>Seller accepts</h3><p>Has to open the app. There's no auction timer, so a bid can just sit.</p><span class="tag">Ops calls here</span></div>
+      <div class="step stall"><b>Step 4</b><h3>Buyer pays</h3><p>Has to open the app again and pay within 48 hours, or the bid lapses.</p><span class="tag">Ops calls here</span></div>
+      <div class="step"><b>Step 5</b><h3>Pickup and QC</h3><p>Vingo collects the item and checks it.</p></div>
+      <div class="step"><b>Step 6</b><h3>Delivered</h3><p>GMV counts only here.</p></div>
     </div>
-    <p class="src">Sources: Inc42, Entrepreneur India, Indian Startup News (Circle); Tracxn, Economic Times (Vingo); OLX Tech blog, Trustpilot (OLX); Fortune, Tubefilter, Whatnot State of Live Selling 2026 (Whatnot). Figures as reported, Dec 2026.</p>
+    <div class="cost">
+      <div><h3>It costs ops time</h3><p>Every call is minutes of a person's day spent on one deal. That doesn't scale as listings grow.</p></div>
+      <div><h3>It costs deals</h3><p>While a bid waits, the buyer can lose interest or buy on OLX, and the item may sell somewhere else.</p></div>
+      <div><h3>It caps growth</h3><p>More listings and more bids just mean more calls. Fixing these two steps makes every growth effort worth more.</p></div>
+    </div>
   </div>
 </section>
 
 <style>
-.gaps{background:var(--soft)}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
-.gap{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-.gap .n{font-family:Archivo,sans-serif;font-weight:800;font-size:40px;color:var(--cob);line-height:1}
-:root[data-theme=dark] .gap .n{color:var(--pad)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .gap .n{color:var(--pad)}}
-.gap h3{margin:10px 0 8px}
-.gap p{color:var(--mute);font-size:15px}
-@media(max-width:820px){.g3{grid-template-columns:minmax(0,1fr)}}
+.why{background:var(--soft)}
+.w4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.wy{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.wy .n{font-family:Archivo,sans-serif;font-weight:800;font-size:34px;line-height:1;color:var(--hi)}
+.wy h3{margin-bottom:6px}
+.wy p{color:var(--mute);font-size:15px}
+@media(max-width:760px){.w4{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band gaps">
+<section class="band why">
   <div class="wrap">
-    <h2>Three gaps I noticed</h2>
-    <p class="lead">This is my outside view, from public info and using the app. I'd want to check each one against real data in week one.</p>
-    <div class="g3">
-      <div class="gap"><div class="n">1</div><h3>Same story as a bigger rival</h3><p>Verification, secure payments and pickup are basics now, and Circle has 2.5× the funding to shout about them. Vingo should be the app people think of for bidding.</p></div>
-      <div class="gap"><div class="n">2</div><h3>Not many people know Vingo yet</h3><p>The Product Hunt launch got zero upvotes, and Tracxn lists one media mention in a year (the funding news). Freebie Friday deserves way more eyeballs than that.</p></div>
-      <div class="gap"><div class="n">3</div><h3>Auctions need a full room</h3><p>Bidding only gets exciting when there's competition. In one city, that means a steady stream of good listings and enough people showing up every Friday.</p></div>
+    <h2>Why people don't open the app</h2>
+    <p class="lead">These are my hypotheses from the outside. The first week would go into checking each one against real calls and data.</p>
+    <div class="w4">
+      <div class="wy"><div class="n">1</div><div><h3>Selling isn't a habit</h3><p>People sell a used gadget a few times a year. Between sales, Vingo isn't an app they open, so it's easy to forget when a bid arrives.</p></div></div>
+      <div class="wy"><div class="n">2</div><div><h3>Scraped sellers never chose Vingo</h3><p>A seller who posted on Facebook Marketplace was brought to Vingo by the team. They may not remember the name, or may still think of it as their Facebook sale, so a Vingo notification means little to them.</p></div></div>
+      <div class="wy"><div class="n">3</div><div><h3>Every reminder sends them back to the app</h3><p>A WhatsApp reminder still says "open the app", and that means finding it, logging in and finding the bid. Each extra step is a chance to drop off.</p></div></div>
+      <div class="wy"><div class="n">4</div><div><h3>Some bids are casual</h3><p>Buyers who came for a ₹1 drop, or who bid on several items, may not feel committed when one bid gets accepted days later.</p></div></div>
     </div>
   </div>
 </section>
 
 <style>
-.plays{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
-.play{border:2px solid var(--ink);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px}
-.play .tag{align-self:flex-start;background:var(--pad);color:#0e0f14;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
-.play ul{margin:0;padding-left:20px;color:var(--mute);font-size:15px}
-.play li{margin:4px 0}
-.proof{font-size:14px;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.fix{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3.5vw,48px);align-items:start;margin-top:26px}
+.fix ol{margin:0;padding-left:22px;display:grid;gap:14px}
+.fix li{padding-left:4px}
+.fix li b{display:block;font-family:Archivo,sans-serif;font-size:18px}
+.fix li span{color:var(--mute);font-size:15px}
+.wa{background:#e7ddd3;border-radius:20px;padding:16px;display:grid;gap:10px;font-size:14px;color:#111}
+.bub{background:#fff;border-radius:10px;padding:10px 12px;box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.bub b{display:block;margin-bottom:2px}
+.bub.me{background:#d9fdd3;justify-self:end;max-width:70%}
+.bts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.bts span{background:#fff;border:1px solid #d6d6d6;border-radius:8px;text-align:center;padding:7px 4px;color:#0a7cff;font-weight:600;white-space:nowrap;font-size:13px}
+.bts.one{grid-template-columns:minmax(0,1fr)}
+.wa small{font-size:13px;color:#555}
+.ladder{margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rung{border:1px solid var(--line);border-radius:14px;padding:14px}
+.rung b{display:block;font-family:Archivo,sans-serif;font-size:15px;color:var(--hi)}
+.rung p{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.fix{grid-template-columns:minmax(0,1fr)}.ladder{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>The fix: let both people say yes where they already are, on WhatsApp</h2>
+    <p class="lead">Vingo already sends WhatsApp reminders and already takes payments through Razorpay. The change is letting the reminder do the job itself, so nobody needs to open the app at all.</p>
+    <div class="fix">
+      <ol>
+        <li><b>The seller accepts in the chat</b><span>Each new bid arrives as a WhatsApp message with the item photo, the amount and three buttons: Accept, Counter, Decline. One tap and the deal moves.</span></li>
+        <li><b>The buyer pays in the chat</b><span>Once accepted, the buyer gets a payment card in WhatsApp and pays by UPI right there. WhatsApp can show Razorpay payment links as a native checkout, so Vingo's existing payment setup carries over.</span></li>
+        <li><b>Scraped sellers meet Vingo on WhatsApp first</b><span>When a Facebook listing is brought over, the seller gets a short WhatsApp hello from Vingo that confirms the item is still available. When a bid arrives later, the number is already familiar.</span></li>
+        <li><b>Calls become the last step, not the first</b><span>Ops only calls when nobody taps after a reminder. If a buyer still doesn't pay, the item goes straight to the next-highest bidder.</span></li>
+      </ol>
+      <div class="wa" aria-label="Mock WhatsApp chat">
+        <div class="bub"><b>Vingo</b>Hi Ravi! We've listed your PS4 Slim on Vingo from your Facebook post. Still available?<div class="bts" style="grid-template-columns:repeat(2,minmax(0,1fr))"><span>Yes, available</span><span>Already sold</span></div></div>
+        <div class="bub"><b>Vingo</b>Arjun bid ₹4,200 on your PS4 Slim. Your asking price is ₹4,500.<div class="bts"><span>Accept ₹4,200</span><span>Counter</span><span>Decline</span></div></div>
+        <div class="bub me">Accept ₹4,200</div>
+        <div class="bub"><b>Vingo → Arjun</b>Your ₹4,200 bid on the PS4 Slim was accepted. Pay within 48 hours and we'll handle pickup.<div class="bts one"><span>Pay ₹4,200 with UPI</span></div></div>
+        <small>Mock-up with sample names and prices.</small>
+      </div>
+    </div>
+    <div class="ladder">
+      <div class="rung"><b>When the bid arrives</b><p>WhatsApp message with buttons to the seller.</p></div>
+      <div class="rung"><b>A few hours later, no tap</b><p>One reminder with the bid amount and a deadline.</p></div>
+      <div class="rung"><b>Still no tap</b><p>Ops calls. Only now does a person step in.</p></div>
+    </div>
+    <p class="src">WhatsApp only allows free-form button messages within 24 hours of a user's last message, so bid alerts would go out as approved message templates with quick-reply buttons. Sources: Vingo help page (bidding, 48-hour payment, Razorpay checkout), WhatsApp Business Platform docs (reply buttons, payments in India).</p>
+  </div>
+</section>
+
+<style>
+.test{background:var(--cobd);color:#fff}
+.test .lead{color:#dfe4ff}
+.t3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.tc{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px}
+.tc b{display:block;font-family:Archivo,sans-serif;font-size:18px;color:var(--pad);margin-bottom:8px}
+.tc p,.tc li{font-size:15px;color:#e8ebff}
+.tc ul{margin:0;padding-left:18px}
+@media(max-width:860px){.t3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band test">
+  <div class="wrap">
+    <h2>How I'd prove it works before anyone builds it fully</h2>
+    <p class="lead">Start small, measure against today, and only scale what moves the numbers.</p>
+    <div class="t3">
+      <div class="tc"><b>1. Measure today</b><ul><li>Ops calls per completed order</li><li>Time from bid to accept</li><li>Share of accepted bids paid within 48 hours</li><li>Share of deals that needed at least one call</li></ul></div>
+      <div class="tc"><b>2. Run a small pilot</b><p>Pick one category, like consoles, and around 50 live listings. Send bids and payment requests through WhatsApp with buttons, built quickly with n8n and the WhatsApp Business API. Keep every other listing on today's process.</p></div>
+      <div class="tc"><b>3. Decide with numbers</b><p>If pilot deals need fewer calls and close faster, roll it out to more categories. If not, the call logs show which step still loses people, and that's the next thing to fix.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.own{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.oc{border:2px solid var(--ink);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.oc p{color:var(--mute);font-size:15px}
+.proof{font-size:14px;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto;color:var(--mute)}
 .proof b{color:var(--ink)}
-@media(max-width:820px){.plays{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.own{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band">
   <div class="wrap">
-    <h2>Four things I'd start on, and why I'm the one to do them</h2>
-    <div class="plays">
-      <div class="play"><span class="tag">Gap 1 · Own bidding</span><h3>Make Freebie Friday a live show</h3><ul><li>Host a weekly live auction on Instagram or YouTube, with countdowns, the story behind each item and a ₹1 opening.</li><li>Cut the best moments into reels, like "got a camera for ₹X".</li><li>Basically what Whatnot did in the US, sized for Bengaluru.</li></ul><p class="proof"><b>Why me:</b> I'm a good anchor, and I'd host it myself.</p></div>
-      <div class="play"><span class="tag">Gap 3 · Supply</span><h3>Get more sellers in niche categories</h3><ul><li>Find people in Bengaluru selling consoles, cameras and guitars on OLX and Facebook.</li><li>Pitch them Vingo: no scam calls, pickup from home, and bids that might beat their asking price.</li><li>Automate the outreach and follow-ups, then close the first deals myself.</li></ul><p class="proof"><b>Why me:</b> I built this exact outreach-and-follow-up flow in n8n at Assessli.</p></div>
-      <div class="play"><span class="tag">Gap 2 · Awareness</span><h3>Bring in Bengaluru creators</h3><ul><li>Get gaming, photography and music micro-creators to list their own gear or bid live.</li><li>Judge each creator by app visits and bids, since views alone don't pay.</li><li>Keep what works and drop what doesn't, every week.</li></ul><p class="proof"><b>Why me:</b> I manage 500+ creators at MPL, and my tests there tripled content views in 2 months.</p></div>
-      <div class="play"><span class="tag">GMV · Conversion</span><h3>Win back people who lost a bid</h3><ul><li>Within an hour of an auction ending, send losing bidders similar listings.</li><li>Call buyers and sellers who get stuck, find out what's stopping them, and help close.</li><li>Log why deals fall through so the product team can spot patterns.</li></ul><p class="proof"><b>Why me:</b> 200+ customer calls and demos at Hintro AI, all about figuring out what held people back.</p></div>
+    <h2>Why I'm a good fit for this problem</h2>
+    <div class="own">
+      <div class="oc"><h3>I've built this kind of automation</h3><p>At Assessli I built an n8n flow that sent outreach and followed up on its own. The same tool can send WhatsApp messages with buttons and react when someone taps.</p><p class="proof"><b>Proof:</b> n8n outreach flow at Assessli, plus bots on SideShift and Discord at MPL.</p></div>
+      <div class="oc"><h3>I can close the deals that still need a person</h3><p>When a bid sits just below what a seller wants, someone has to call both sides and find a price that works. That's the negotiation part of the role.</p><p class="proof"><b>Proof:</b> 200+ customer calls and demos at Hintro AI, finding what held people back.</p></div>
     </div>
   </div>
 </section>
 
 <style>
-.week{background:var(--cobd);color:#fff}
+.week{background:var(--soft)}
 .days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
-.day{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:16px}
-.day b{display:block;font-family:Archivo,sans-serif;font-size:18px;color:var(--pad);margin-bottom:6px}
-.day p{font-size:15px;color:#e8ebff}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.25)}
-.foot p{font-size:15px;color:#dfe4ff;max-width:56ch}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.day b{display:block;font-family:Archivo,sans-serif;font-size:18px;color:var(--hi);margin-bottom:6px}
+.day p{font-size:15px;color:var(--mute)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.foot p{font-size:15px;color:var(--mute);max-width:56ch}
+.foot .btn{color:var(--ink);border-color:var(--ink)}
+.foot .btn.y{color:#0e0f14;border-color:var(--pad)}
 @media(max-width:900px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.days{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -176,11 +250,11 @@ tr.us td{background:color-mix(in srgb,var(--pad) 18%,transparent)}
   <div class="wrap">
     <h2>What my first week would look like</h2>
     <div class="days">
-      <div class="day"><b>Monday</b><p>Learn the app properly: list something, bid on something, sit in on a QC check (VR headsets included).</p></div>
-      <div class="day"><b>Tuesday</b><p>Talk to 10 buyers and 10 sellers and find out where they hesitate.</p></div>
-      <div class="day"><b>Wednesday</b><p>Set up seller outreach for one niche, probably consoles.</p></div>
-      <div class="day"><b>Thursday</b><p>Brief 5 Bengaluru creators and plan Friday's live show.</p></div>
-      <div class="day"><b>Friday</b><p>Host Freebie Friday live, then message every bidder who didn't win.</p></div>
+      <div class="day"><b>Monday</b><p>Pull the last 30 days of bids. Measure how many deals needed a call, and at which step.</p></div>
+      <div class="day"><b>Tuesday</b><p>Sit with ops on their calls. Log why each seller or buyer didn't open the app.</p></div>
+      <div class="day"><b>Wednesday</b><p>Check the four reasons above against those logs and rank them.</p></div>
+      <div class="day"><b>Thursday</b><p>Build a first WhatsApp accept-and-pay flow in n8n for one category.</p></div>
+      <div class="day"><b>Friday</b><p>Start the pilot on about 50 listings, and personally follow up on every stalled deal.</p></div>
     </div>
     <div class="foot">
       <p>Before this: MPL (Product Growth), Assessli (Founder's Office), Hintro AI (Growth) and Moon Finance (Design & Product). If this sounds like a fit, I'd love 15 minutes to chat.</p>
@@ -189,11 +263,5 @@ tr.us td{background:color-mix(in srgb,var(--pad) 18%,transparent)}
   </div>
 </section>
 
-<script>
-{
-  const lbl=()=>{for(const t of document.querySelectorAll('table.stack')){const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows){[...r.cells].forEach((c,i)=>{if(!c.dataset.l)c.dataset.l=h[i]||''})}}};
-  lbl();
-}
-</script>
 </body>
 </html>
